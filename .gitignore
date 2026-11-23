@@ -428,3 +428,6 @@ FodyWeavers.xsd
 #*.lscache
 
 .idea
+
+# Ignore vite dist folder in wwwroot
+**/wwwroot/*

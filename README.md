@@ -12,4 +12,6 @@ To build a flash sale ticketing platform using:
 - RabbitMQ for message queuing.
 
 ## How to run
-wip
+In "./Application/FlashSaleTicketingPlatform.client" run "npm run build" for production and "npm run dev" for development.  
+Then in "./Application/FlashSaleTicketingPlatform.Server" use and IDE like Visual Studio, Rider or VS Code with the .NET SDK and C# Dev Kit extension pack to run the application.  
+You'll find the url of the application in the output of the IDE.

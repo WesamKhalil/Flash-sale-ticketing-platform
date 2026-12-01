@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="FlashSaleTicketingPlatform.Server/FlashSaleTicketingPlatform.Server.csproj" />
+  <Project Path="FlashSaleTicketingPlatform.Tests/FlashSaleTicketingPlatform.Tests.csproj" />
 </Solution>

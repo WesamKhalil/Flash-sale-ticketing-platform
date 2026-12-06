@@ -18,8 +18,9 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - name: Build
-        run: dotnet build
+# The Tests step builds the project so to speed up pipeline commenting out build
+#      - name: Build
+#        run: dotnet build
       - name: Tests
         run: dotnet test
   frontend:
@@ -33,6 +34,7 @@ jobs:
         with:
           node-version: '22.x'
           cache: npm
+          cache-dependency-path: Application/FlashSaleTicketingPlatform.client/package-lock.json
       - name: Install dependencies
         run: npm ci
       - name: Build

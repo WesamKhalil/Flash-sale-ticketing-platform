@@ -13,7 +13,5 @@ public class HealthEndpointTests : WebApplicationFactory<Program>
         var response = await client.GetAsync("/health");
         
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
-        
-        Assert.Equal(HttpStatusCode.Conflict, response.StatusCode);
     }
 }

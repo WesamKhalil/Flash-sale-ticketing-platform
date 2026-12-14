@@ -1,0 +1,7 @@
+.git
+.idea
+node_modules
+**/bin
+**/obj
+**/dist
+Application/FlashSaleTicketingPlatform.Server/wwwroot

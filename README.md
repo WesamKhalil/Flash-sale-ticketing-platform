@@ -30,3 +30,4 @@ You'll find the url of the application in the output of the IDE.
 |------------|----|-------------|
 | 2026-12-05 | #1 | Created basic ASP.NET Core app with React.js frontend, added a basic test project, and a README.md file with goals, non goals, how to run and a changelog.|
 | 2026-12-06 | #2 | Created GitHub Actions CI pipeline.|
+| 2026-12-14 | #3 | Added Dockerfile.|
